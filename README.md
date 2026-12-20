@@ -8,3 +8,9 @@ The analytic period uses the complete elliptic integral reduced by the arithmeti
 Ideal rigid pendulum, uniform gravity and no losses. A flexible string cannot maintain the assumed constraint at all release angles.
 
 Built for Computational Science Challenge. OpenAI Codex generated the concept, code, tests and text and performed verification. No external libraries or datasets.
+
+## Browser experiment
+
+![Five degrees](before.jpg)
+
+![120 degrees after 5.48 seconds](after.jpg)
